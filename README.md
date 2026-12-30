@@ -1,20 +1,18 @@
 # Another year with you
 
-A simple romantic New Year story page. Open `index.html` in a browser; there is nothing to install.
+A romantic New Year story page. Open `index.html` in a browser; there is nothing to install.
 
-The intro is a playful six-tap file-error repair. Each click shows a message and moves the popup. Edit the messages in the `virus-messages` list in `index.html`. The ending's “Read our year again” button resets the intro and lets the story replay.
-
-The first screen has a theme-song player linked to the Paramore audio file in `music/`. Keep that file in the folder when sharing the site.
+The story starts with a six-tap moving file-error popup, then a memory recovery, theme song player, photo memories, moving collage, awards, letter, question, and fireworks ending.
 
 ## Personalize it in `index.html`
 
-- Change any paragraph, heading, caption, or button text right where it appears.
-- Change the recovery messages inside the hidden `loading-lines` block, including “my love.”
-- Change the three numbers by editing `data-count="12"`, `data-count="238"`, and `data-count="47"`.
-- Put your photos in a `photos` folder beside `index.html`, then edit each image's `src`. For example, change `photos/our-beginning.jpg` to `photos/first-date.jpg`. There are separate photo paths on all three award screens too.
-- The collage has 12 ready-made photo slots (`photos/collage-01.jpg` through `photos/collage-12.jpg`). It scrolls automatically in two rows; the on-page button pauses or resumes it. Copy a `.collage-tile` block in the HTML if you want more.
-- Edit the letter in the paragraph with `id="letter-text"`.
+- Change any paragraph, heading, caption, or button text where it appears.
+- Change the recovery messages in the hidden `loading-lines` block.
+- Change the three animated numbers in the `data-count` attributes: dates, food photos, and "k fine" / "limot nako baby" moments.
+- Change photo paths in each image `src`. The four memory photos are portrait-cropped on phones.
+- The collage has 12 slots (`photos/collage-01.jpg` through `photos/collage-12.jpg`). It scrolls in two rows and has a pause button. Copy a `.collage-tile` block in the HTML to add more photos.
+- Change the letter in the paragraph with `id="letter-text"`.
 
-The HTML has comments beside the photo and letter areas to help you find them. The letter is behind the illustrated envelope; change its words in the `letter-text` paragraph. Keep the image files with the page when you share the folder.
+The theme song player is on the page after the recovery animation. It uses the audio file in the `music` folder and keeps playing between pages. Keep the `music` folder and all photo files with the site when you share it.
 
-The page turns use a slow fold and unfold effect. Change the `.52s` and `.95s` values in the `.fold-out` and `.fold-in` rules in `styles.css` to make the paper turn faster or slower. For example, `1.2s` makes the unfolding slower.
+The paper page turns use the `.fold-out` and `.fold-in` animation rules in `styles.css`.
