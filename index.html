@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8f3">
+  <title>Another year with you</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="sparkle sparkle-one" aria-hidden="true">✦</div>
+  <div class="sparkle sparkle-two" aria-hidden="true">✧</div>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+  <main class="page">
+    <header class="top">
+      <a class="brand" href="#"><span>♡</span> a little something for you</a>
+      <button class="mini-song" id="mini-song" type="button" aria-label="Pause theme song" hidden>♫ <span>Pause
+          song</span></button>
+      <div class="year">2026 <i>→</i> 2027</div>
+    </header>
+    <div class="progress" aria-label="Story progress"><span id="step-label">A YEAR OF US</span><span id="step-number">01
+        / 16</span></div>
+
+    <!-- Edit the story words, photo paths, and captions in this HTML file. -->
+
+
+    <section class="screen active" data-screen="0">
+      <div class="virus-window" id="virus-alert">
+        <div class="virus-top"><span class="virus-light"></span><span>LOVE.EXE · EMERGENCY SCAN</span><span>2026</span>
+        </div>
+        <div class="virus-body">
+          <div class="virus-error-row">
+            <div class="virus-icon" aria-hidden="true">X</div>
+            <div class="virus-copy">
+              <p class="eyebrow" id="virus-alert-status">MEMORY FILE ERROR</p>
+              <p class="intro" id="virus-message" aria-live="polite">Click “Fix” to save your unsaved 2026 memories.</p>
+            </div>
+          </div>
+          <div class="virus-progress">
+            <div class="virus-progress-track"><span id="virus-progress-fill"></span></div><span id="virus-count">0 / 6
+              FIXES</span>
+          </div>
+          <button class="button virus-button" id="virus-fix"><span id="virus-button-label">Fix</span><span
+              aria-hidden="true">↗</span></button>
+          <!-- Edit these six messages. The popup moves after each Fix click. -->
+          <ol id="virus-messages" hidden>
+            <li>Repair 1/6: Too many cute memories. The system is overwhelmed.</li>
+            <li>Repair 2/6: More patience baby!.</li>
+            <li>Repair 3/6: Kulang pa.</li>
+            <li>Repair 4/6: Naa diri pa.</li>
+            <li>Repair 5/6: Last one baby!.</li>
+            <li>Repair complete! I’m keeping every memory. Opening our archive...</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen" data-screen="1">
+      <div class="tiny-heart">✧</div>
+      <p class="eyebrow">PLEASE WAIT, MY BABY</p>
+      <h1>Gathering up<br><em>all our little moments.</em></h1>
+      <div class="loading-track"><span id="loading-fill"></span></div>
+      <p class="loading-message" id="loading-message">Recovering laughs...</p>
+      <!-- Change these loading lines here, including her name in the last one. -->
+      <div id="loading-lines" hidden><span>Recovering laughs...</span><span>Restoring late-night
+          talks...</span><span>Deleting arguments... just kidding, you won those.</span><span>Recovery complete, my
+          baby. ♡</span></div>
+    </section>
+
+    <section class="screen music-screen" data-screen="2">
+      <div class="tiny-heart">♫</div>
+      <p class="eyebrow">BEFORE OUR MEMORIES</p>
+      <h1>First, a song<br><em>that feels like us.</em></h1>
+      <p class="intro">This one always makes me think of you.</p>
+      <div class="music-card">
+        <div class="record-wrap" aria-hidden="true">
+          <div class="record"><span>♡</span></div>
+        </div>
+        <div class="song-info">
+          <p class="song-label">OUR THEME SONG</p>
+          <h2>The Only Exception</h2>
+          <p>Paramore · 2009</p>
+        </div>
+        <audio id="theme-song" preload="metadata">
+          <source src="music/[팝송추천] Paramore - The only exception 가사해석_한글자막_번역_Lyric Video.mp3" type="audio/mpeg">
+        </audio>
+        <div class="player-controls"><button class="play-button" id="theme-play" type="button"
+            aria-label="Play our theme song">▶</button>
+          <div class="player-right"><input id="theme-seek" type="range" min="0" max="100" value="0"
+              aria-label="Seek through the song"><span id="theme-time">0:00 / 0:00</span></div>
+        </div>
+        <p class="music-status" id="theme-status" aria-live="polite">Tap play whenever you’re ready. ♡ skip in 1:00 if
+          you want</p>
+      </div>
+      <button class="button" data-next="3">Continue to our memories <span>→</span></button>
+    </section>
+
+    <section class="screen" data-screen="3">
+      <p class="eyebrow">01 · WHERE IT STARTED</p>
+      <h1>October us had<br><em>no idea what was coming.</em></h1>
+      <div class="photo-wrap">
+        <div class="photo-placeholder"><span>♡</span><small>YOUR PHOTO GOES HERE</small></div>
+        <!-- Replace the src with a photo path inside the photos folder. -->
+        <img class="photo" src="photos/first.jpg" alt="A photo from the beginning of our story">
+      </div>
+      <p class="caption">Our very first chapter. I’m so glad it was you, baby.</p>
+      <button class="button" data-next="4">Keep going <span>→</span></button>
+    </section>
+
+    <section class="screen" data-screen="4">
+      <p class="eyebrow">02 · THE VERY OFFICIAL STATS</p>
+      <h1>Our year,<br><em>by the numbers.</em></h1>
+      <div class="stats">
+        <div><strong data-count="5">0</strong><span>dates together</span></div>
+        <div><strong data-count="67">0</strong><span>asaran</span></div>
+        <div><strong data-count="999">0</strong><span>How many times you said "k fine"</span></div>
+      </div>
+      <button class="button" data-next="5">My favorite moments <span>→</span></button>
+    </section>
+
+    <section class="screen" data-screen="5">
+      <p class="eyebrow">03 · LITTLE MOMENTS I KEPT</p>
+      <h1>My favorite thing<br><em>is doing life with you.</em></h1>
+      <div class="memory-stage">
+        <article class="memory active">
+          <div class="photo-wrap">
+            <div class="photo-placeholder"><span>♡</span><small>YOUR PHOTO GOES HERE</small></div><img class="photo"
+              src="photos/beach1.jpg" alt="One of our favorite memories">
+          </div>
+          <p class="caption">Unang Ligo sa Beach Together.</p>
+        </article>
+        <article class="memory">
+          <div class="photo-wrap">
+            <div class="photo-placeholder"><span>♡</span><small>YOUR PHOTO GOES HERE</small></div><img class="photo"
+              src="photos/court.jpg" alt="One of our favorite memories">
+          </div>
+          <p class="caption">Me, courting my baby.</p>
+        </article>
+        <article class="memory">
+          <div class="photo-wrap">
+            <div class="photo-placeholder"><span>♡</span><small>YOUR PHOTO GOES HERE</small></div><img class="photo"
+              src="photos/official.jpg" alt="One of our favorite memories">
+          </div>
+          <p class="caption">Finally Official GF and BF!.</p>
+        </article>
+        <article class="memory">
+          <div class="photo-wrap">
+            <div class="photo-placeholder"><span>♡</span><small>YOUR PHOTO GOES HERE</small></div><img class="photo"
+              src="photos/night.jpg" alt="One of our favorite memories">
+          </div>
+          <p class="caption">That night with you is the kind of peace I’d fight to protect forever, and the one moment
+            I’d happily relive again and again.</p>
+        </article>
+      </div>
+      <div class="memory-controls"><button class="round-button" id="prev-memory"
+          aria-label="Previous memory">←</button><span id="memory-count">01 / 04</span><button
+          class="button memory-next-button" id="next-memory">Next photo <span>→</span></button></div>
+    </section>
+
+    <section class="screen collage-screen" data-screen="6">
+      <p class="eyebrow">03 · A LITTLE PHOTO DUMP OF US</p>
+      <h1>Too many favorites<br><em>to fit in one year.</em></h1>
+      <p class="intro">Every blurry, silly, lovely little piece of us. I’d keep them all.</p>
+      <button class="collage-toggle" id="collage-toggle" type="button" aria-pressed="false">Pause photos</button>
+      <!-- Change these src paths. Copy a collage-tile block to add more photos. -->
+      <div class="collage">
+        <div class="collage-tile tile-large">
+          <div class="photo-placeholder"><span>♡</span><small>ADD PHOTO 01</small></div><img class="photo"
+            src="photos/beach.jpg" alt="A favorite photo of us">
+        </div>
+        <div class="collage-tile">
+          <div class="photo-placeholder"><span>✦</span><small>ADD PHOTO 02</small></div><img class="photo"
+            src="photos/bfgf.jpg" alt="A favorite photo of us">
+        </div>
+        <div class="collage-tile">
+          <div class="photo-placeholder"><span>♡</span><small>ADD PHOTO 03</small></div><img class="photo"
+            src="photos/city lights.jpg" alt="A favorite photo of us">
+        </div>
+        <div class="collage-tile tile-wide">
+          <div class="photo-placeholder"><span>✧</span><small>ADD PHOTO 04</small></div><img class="photo"
+            src="photos/cutiebaby toys.jpg" alt="A favorite photo of us">
+        </div>
+        <div class="collage-tile">
+          <div class="photo-placeholder"><span>♡</span><small>ADD PHOTO 05</small></div><img class="photo"
+            src="photos/roblox.jpg" alt="A favorite photo of us">
+        </div>
+        <div class="collage-tile">
+          <div class="photo-placeholder"><span>✦</span><small>ADD PHOTO 06</small></div><img class="photo"
+            src="photos/sabang.jpg" alt="A favorite photo of us">
+        </div>
+        <div class="collage-tile">
+          <div class="photo-placeholder"><span>♡</span><small>ADD PHOTO 07</small></div><img class="photo"
+            src="photos/s8.jpg" alt="A favorite photo of us">
+        </div>
+        <div class="collage-tile">
+          <div class="photo-placeholder"><span>✧</span><small>ADD PHOTO 08</small></div><img class="photo"
+            src="photos/swap fit.jpg" alt="A favorite photo of us">
+        </div>
+        <div class="collage-tile">
+          <div class="photo-placeholder"><span>♡</span><small>ADD PHOTO 09</small></div><img class="photo"
+            src="photos/photobooth.jpg" alt="A favorite photo of us">
+        </div>
+        <div class="collage-tile">
+          <div class="photo-placeholder"><span>✦</span><small>ADD PHOTO 10</small></div><img class="photo"
+            src="photos/park.jpg" alt="A favorite photo of us">
+        </div>
+        <div class="collage-tile">
+          <div class="photo-placeholder"><span>♡</span><small>ADD PHOTO 11</small></div><img class="photo"
+            src="photos/foodnight.jpg" alt="A favorite photo of us">
+        </div>
+        <div class="collage-tile">
+          <div class="photo-placeholder"><span>✧</span><small>ADD PHOTO 12</small></div><img class="photo"
+            src="photos/toys.jpg" alt="A favorite photo of us">
+        </div>
+      </div>
+      <button class="button" data-next="7">And the awards go to… <span>→</span></button>
+    </section>
+
+    <section class="screen award-screen" data-screen="7">
+      <p class="eyebrow">04 · THE AWARDS CEREMONY · 01 / 03</p>
+      <h1>Best in<br><em>kakupalan.</em></h1>
+      <div class="photo-wrap award-photo">
+        <div class="photo-placeholder"><span>✧</span><small>ADD A PHOTO OF HER LAUGHING</small></div><img class="photo"
+          src="photos/laugh.jpg" alt="Her beautiful laugh">
+      </div>
+      <p class="caption">Your laugh is still my favorite sound.</p><button class="button" data-next="8">Next award
+        <span>→</span></button>
+    </section>
+
+    <section class="screen award-screen" data-screen="8">
+      <p class="eyebrow">04 · THE AWARDS CEREMONY · 02 / 03</p>
+      <h1>Professional<br><em>Tampohin.</em></h1>
+      <div class="photo-wrap award-photo">
+        <div class="photo-placeholder"><span>♡</span><small>ADD A CUTE POUTY PHOTO</small></div><img class="photo"
+          src="photos/jabeebaby.jpg" alt="Her adorable pout">
+      </div>
+      <p class="caption">The pout is powerful. I never stand a chance.</p><button class="button" data-next="9">Next
+        award <span>→</span></button>
+    </section>
+
+    <section class="screen award-screen" data-screen="9">
+      <p class="eyebrow">04 · THE AWARDS CEREMONY · 03 / 03</p>
+      <h1>The person I’d choose<br><em>again and again.</em></h1>
+      <div class="photo-wrap award-photo">
+        <div class="photo-placeholder"><span>✦</span><small>ADD A FAVORITE PHOTO OF YOU TWO</small></div><img
+          class="photo" src="photos/mybaby.jpg" alt="The two of you together">
+      </div>
+      <p class="caption">Every time. Every universe. Still you.</p><button class="button" data-next="10">One last file
+        <span>→</span></button>
+    </section>
+
+    <section class="screen" data-screen="10">
+      <p class="eyebrow">05 · A VERY SPECIAL FILE</p>
+      <h1 class="glitch">This file can’t<br>be summarized.</h1>
+      <p class="intro">Some things are too big for a little year-end report. You’ll have to open this one.</p><button
+        class="button" data-next="11">Open anyway <span>♡</span></button>
+    </section>
+
+    <section class="screen envelope-screen" data-screen="11">
+      <p class="eyebrow">A LETTER I WROTE JUST FOR YOU</p>
+      <h1>Whenever<br><em>you’re ready.</em></h1>
+      <p class="intro">There’s something I want you to know, in my own words.</p>
+      <button class="envelope-button" id="open-letter" aria-label="Open your letter"><span class="envelope"><span
+            class="envelope-paper"><span>my baby,</span></span><span class="envelope-flap"></span><span
+            class="envelope-seal">♡</span></span><span class="envelope-label">JUST FROM ME TO YOU
+          <span>✧</span></span></button>
+      <p class="envelope-hint">tap the envelope to open</p>
+    </section>
+
+    <section class="screen letter-screen" data-screen="12">
+      <p class="eyebrow">JUST FROM ME TO YOU</p>
+      <h1>My favorite<br><em>thing is us.</em></h1>
+      <!-- Edit this paragraph directly. It types out after she opens the envelope. -->
+      <p class="letter" id="letter-text">I could count the dates and photos, but not what it’s meant to have you here.
+        Thank you so much for being the best girlfriend ever, baby. I thank the universe every day for bringing us
+        together. Baby, I promise to always try my hardest to understand you and the love we share, and to be the best
+        boyfriend I can possibly be. I know I'm not perfect and I'll make mistakes along the way, so I just hope you
+        never grow tired of me because making you happy is everything to me. What we have is the purest, most effortless
+        love I’ve ever experienced, my baby. I love you to the moon and back.
+      </p>
+      <p class="signature">Always yours. ♡</p><button class="button letter-next" data-next="13">Save this year
+        <span>→</span></button>
+    </section>
+
+    <section class="screen" data-screen="13">
+      <div class="tiny-heart">✓</div>
+      <p class="eyebrow">ARCHIVE STATUS · SAFE</p>
+      <h1>2026 saved<br><em>successfully.</em></h1>
+      <p class="intro">All our laughs, all our little moments, all the love. One more thing...</p><button class="button"
+        data-next="14">Tell me <span>→</span></button>
+    </section>
+
+    <section class="screen question-screen" data-screen="14">
+      <div class="tiny-heart">♡</div>
+      <p class="eyebrow">MY FAVORITE PERSON</p>
+      <h1>Would you spend<br><em>another wonderful<br>year with me?</em></h1>
+      <p class="intro">Same us. More little adventures. More choosing each other.</p>
+      <div class="answers"><button class="button" data-next="15">Yes ♡</button><button class="button button-soft"
+          data-next="15">Absolutely yes ✦</button></div>
+    </section>
+
+    <section class="screen ending" data-screen="15">
+      <div class="tiny-heart">✧</div>
+      <p class="eyebrow">YOU + ME · YEAR TWO</p>
+      <h1>2027: now loading,<br><em>with you ♥</em></h1>
+      <p class="intro">More memories to make.<br>I already know you’ll be my favorite part. I love you so much, my baby.
+      </p><button class="text-button" data-restart>Read our year again ↺</button>
+    </section>
+
+    <footer class="bottom"><span>MADE WITH ALL MY LOVE</span><span>♡</span><span>MORE TO COME</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+
+</html>
